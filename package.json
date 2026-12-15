@@ -3,7 +3,7 @@
   "displayName": "WinCC OA Project Admin",
   "description": "Central control and monitoring for WinCC OA projects - project management, system status, and manager control",
   "publisher": "RichardJanisch",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "author": "RichardJanisch",
   "license": "MIT",
   "icon": "resources/wincc_oa_control_512.png",
@@ -12,7 +12,7 @@
     "url": "https://github.com/winccoa-tools-pack/vscode-winccoa-project-admin"
   },
   "engines": {
-    "vscode": "^1.109.2"
+    "vscode": "^1.110.0"
   },
   "categories": [
     "Other"
@@ -897,23 +897,23 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.6",
-    "@types/node": "^25.3.0",
-    "@types/vscode": "^1.109.0",
-    "@typescript-eslint/eslint-plugin": "^8.56.0",
+    "@types/node": "^25.9.12",
+    "@types/vscode": "^1.110.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.55.0",
-    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^2.5.2",
     "@vscode/vsce": "^3.7.1",
     "copyfiles": "^2.4.1",
     "eslint": "^8.50.0",
     "glob": "^13.0.6",
-    "markdownlint-cli": "^0.47.0",
+    "markdownlint-cli": "^0.50.1",
     "mocha": "^11.3.0",
     "prettier": "^2.8.8",
-    "ts-loader": "^9.5.4",
+    "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.2.0",
-    "webpack": "^5.105.2",
+    "webpack": "^5.113.0",
     "webpack-cli": "^6.0.1"
   },
   "config": {
