@@ -5,6 +5,35 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.0] - 2026-12-09
+
+### Added
+
+- Add rebase-open-prs workflow (#79)
+- migrate to org-level reusable workflows (#73)
+
+### Fixed
+
+- update old repository URLs in README links
+
+### Changed
+
+- bump uuid and @azure/identity (#115)
+- deps-dev(deps-dev): bump fast-uri from 3.1.0 to 3.1.9 (#117)
+- deps-dev(deps-dev): bump undici from 7.24.5 to 7.30.5 (#114)
+- deps-dev(deps-dev): bump the dev-tools group across 1 directory with 4 updates (#108)
+- bump linkify-it from 5.0.0 to 5.0.2 (#120)
+- bump js-yaml and markdownlint-cli (#121)
+- deps-dev(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 (#109)
+- deps-dev(deps-dev): bump @types/node (#107)
+- deps-dev(deps-dev): bump qs from 6.15.0 to 6.17.1 (#110)
+- deps-dev(deps-dev): bump the testing group across 1 directory with 2 updates (#106)
+- align .github with the template (workflows, rulesets, settings) (#105)
+- use org changelog actions, drop local copies (#104)
+- Change trigger branch from master to develop
+- Update rebase-open-prs workflow for master branch (#103)
+- fix version and bug-report links (#91)
+
 ## [2.5.0] - 2026-03-08
 
 ### Added
