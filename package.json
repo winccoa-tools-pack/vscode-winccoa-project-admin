@@ -2,7 +2,7 @@
   "name": "winccoa-project-admin",
   "displayName": "WinCC OA Project Admin",
   "description": "Central control and monitoring for WinCC OA projects - project management, system status, and manager control",
-  "publisher": "RichardJanisch",
+  "publisher": "winccoa-tools-pack",
   "version": "2.6.0",
   "author": "RichardJanisch",
   "license": "MIT",
