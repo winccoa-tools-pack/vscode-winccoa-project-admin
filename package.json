@@ -920,7 +920,7 @@
     "winccoaImage": "mpokornyetm/winccoa-tools-pack-npm-winccoa-core:npm-winccoa-core"
   },
   "dependencies": {
-    "@winccoa-tools-pack/npm-winccoa-core": "0.2.6",
+    "@winccoa-tools-pack/npm-winccoa-core": "2.0.11",
     "chokidar": "^3.6.0"
   }
 }
