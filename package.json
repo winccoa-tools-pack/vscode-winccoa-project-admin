@@ -899,7 +899,7 @@
     "@types/mocha": "^10.0.6",
     "@types/node": "^25.9.13",
     "@types/vscode": "^1.110.0",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.55.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^2.5.2",
@@ -913,7 +913,7 @@
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.2.0",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.0",
     "webpack-cli": "^7.3.3"
   },
   "config": {
