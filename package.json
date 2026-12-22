@@ -902,7 +902,7 @@
     "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.55.0",
     "@vscode/test-cli": "^0.0.16",
-    "@vscode/test-electron": "^2.5.2",
+    "@vscode/test-electron": "^4.0.0",
     "@vscode/vsce": "^4.1.1",
     "copyfiles": "^2.4.1",
     "eslint": "^8.50.0",
