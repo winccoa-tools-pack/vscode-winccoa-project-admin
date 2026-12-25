@@ -5,6 +5,33 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.1] - 2026-12-23
+
+### Fixed
+
+- auto-merge major Dependabot updates (#130)
+- use organization marketplace publisher
+
+### Changed
+
+- deps-dev(deps-dev): bump @vscode/test-electron from 2.5.2 to 4.0.0 (#145)
+- deps-dev(deps-dev): bump the npm-patch-minor group with 2 updates (#143)
+- group project admin dependency updates (#142)
+- deps-dev(deps-dev): bump glob from 14.0.6 to 15.0.8 (#141)
+- deps-dev(deps-dev): bump typescript from 5.9.3 to 6.0.3 (#140)
+- bump @winccoa-tools-pack/npm-winccoa-core (#137)
+- deps-dev(deps-dev): bump @vscode/test-cli (#133)
+- deps-dev(deps-dev): bump mocha from 11.8.0 to 12.0.3 (#136)
+- deps-dev(deps-dev): bump the dev-tools group across 1 directory with 3 updates (#134)
+- deps-dev(deps-dev): bump @types/node (#132)
+- add pull request activity labels (#131)
+- deps-dev(deps-dev): bump glob from 13.0.6 to 14.0.6
+- deps-dev(deps-dev): bump webpack-cli from 6.0.1 to 7.3.3 (#77)
+- bump crazy-max/ghaction-github-labeler from 6 to 7
+- bump css-what and @vscode/vsce
+- deps-dev(deps-dev): bump brace-expansion from 1.1.12 to 1.1.22 (#116)
+- deps-dev(deps-dev): bump browserslist from 4.28.1 to 4.29.6 (#118)
+
 ## [2.6.0] - 2026-12-09
 
 ### Added
