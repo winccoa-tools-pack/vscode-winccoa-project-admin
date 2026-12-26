@@ -921,6 +921,6 @@
   },
   "dependencies": {
     "@winccoa-tools-pack/npm-winccoa-core": "2.0.11",
-    "chokidar": "^3.6.0"
+    "chokidar": "^6.0.1"
   }
 }
